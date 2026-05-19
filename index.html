@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foco</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav>
+        <div class="logo">Foco</div>
+
+        <ul class="nav-links">
+            <li><a href="#funcionalidades">Funcionalidades</a></li>
+            <li><a href="#precos">Preços</a></li>
+            <li><a href="#sobre">Sobre</a></li>
+        </ul>
+
+        <button class="hamburguer" id="hamburguer">☰</button>
+
+        <a href="#precos" class="btn-cta">Começar grátis</a>
+    </nav>
+
+    <section class="hero">
+        <h1>Organize sua vida. <span>Sem esforço.</span></h1>
+        <p>O foco ajuda freelancer a gerenciar tarefas, prazos e projetos em um só lugar.</p>
+        <button class="btn-hero" onclick="document.getElementById('funcionalidades').scrollIntoView({behavior: 'smooth'})">Começar grátis</button>
+    </section>
+
+    <section class="features" id="funcionalidades">
+        <h2>Por que usar o Foco?</h2>
+        <div class="features-grid">
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Rápido e simples</h3>
+                <p>Crie e organize tarefas em segundos, sem complicação</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📅</div>
+                <h3>Controle de Prazos</h3>
+                <p>Nunca perca um deadline. Visualize tudo em um calendário.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">📊</div>
+                <h3>Relatórios Claros</h3>
+                <p>Veja sua produtividade crescer com relatórios semanais.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta" id="precos">
+        <h2>Pronto para ter mais foco?</h2>
+        <p>Junte-se a milhares de freelancers que já usam o Foco.</p>
+        <button class="btn-cta-final" onclick="abrirModal()">Criar conta grátis →</button>
+    </section>
+
+    <footer id="sobre">
+        <p>© 2025 Foco. Feito com ☕ no Brasil.</p>
+    </footer>
+
+    <!-- Modal -->
+    <div class="modal-fundo" id="modal">
+        <div class="modal">
+            <button class="modal-fechar" onclick="fecharModal()">✕</button>
+            <h3>Crie sua conta grátis</h3>
+            <p>Comece a usar o Foco hoje mesmo.</p>
+            <input type="email" id="email" placeholder="seu@email.com" />
+            <button class="modal-btn" onclick="cadastrar()">Entrar na lista →</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
